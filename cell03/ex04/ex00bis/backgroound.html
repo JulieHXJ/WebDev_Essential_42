@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background</title>
+    <link rel="stylesheet" href="backgroound.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <button id="colorBtn">Click Me To Change Color</button>
+
+    <script>
+        $(document).ready(function() {
+            const colors = ["#FAEBD7", "#00FFFF", "#8A2BE2", "#5F9EA0", "#D2691E", "#006400", "#8B0000"];
+            $("#colorBtn").click(function() {
+                const randomColor = colors[Math.floor(Math.random() * colors.length)];
+                $("body").css("background-color", randomColor);
+            });
+
+        });
+      </script>
+</body>
+</html>

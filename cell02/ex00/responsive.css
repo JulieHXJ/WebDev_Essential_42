@@ -1,0 +1,24 @@
+
+html, body {
+    margin: 0;
+    height: 100%;
+}
+        
+table {
+    width: 100%;      /* full width of the page */
+    height: 100%;     /* full height of the page */
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+        
+td {
+    border: 1px solid black;
+    text-align: left;
+    background-color: lightblue;
+    font-size: 2em;
+    padding: 20px;
+}
+        
+.right {
+    background-color: lightgreen;
+}

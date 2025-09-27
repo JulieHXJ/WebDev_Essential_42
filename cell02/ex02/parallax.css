@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; font-family: Arial, sans-serif; }
+
+.parallax {
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.img-1 {
+    background-image: url(https://assets.weforum.org/article/image/0ZUBmNNVLRCfn3NdU55nQ00UF64m2ObtcDS0grx02fA.jpg);
+
+}
+
+.img-2 {
+    background-image: url(https://www.climaterealityproject.org/sites/default/files/timothy-eberly-lhm2nldtc9g-unsplash.jpg);
+}
+
+.msg {
+    margin: 0;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: black;
+    font-size: 48px;
+}
+
+.block {
+    background-color: black;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}

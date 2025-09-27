@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HomePage</title>
+	<style>
+    body { 
+		min-height: 100vh; 
+		margin: 0;
+		display: flex; 
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		text-align: center; 
+		background-image: url(https://printablegraphics.in/wp-content/uploads/2018/01/Abstract-Html-background-image.jpg);
+		background-size: cover; 
+		background-position: center;
+	}
+	h1 {
+		font-size: 48px;
+		color: #ffffffb6;
+		margin-bottom: 10px;
+		text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+	}
+	p {
+		font-size: 15px;
+		font-family: Arial, Helvetica, sans-serif;
+		color: #ffffffb6;
+      	margin-bottom: 20px;
+		text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+	}
+	table {
+		margin: 0 auto;
+		border-collapse: collapse;
+		box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+	}
+	td {
+		border: 1px solid black;
+		padding: 20px 40px;
+		font-size: 24px;
+		font-weight: bold;
+		transition: background-color 0.3s, transform 0.3s;
+	}
+	td a {
+      text-decoration: none;
+      color: black;
+      display: block;
+    }
+    td:hover {
+      background-color: lightblue;
+      transform: scale(1.05);
+    }
+
+
+	.buttons {
+      display: flex;
+      gap: 20px; /* space between buttons */
+    }
+    .btn {
+      border: 1px solid #ffffffb6;
+      padding: 15px 40px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #ffffffb6;
+      background-color: transparent;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border-radius: 6px;
+    }
+    .btn:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+	/* Fly-in effect */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: transform 600ms ease, opacity 600ms ease;
+      will-change: transform, opacity;
+    }
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+    <header class="text-center mb-5">
+      <h1 class="fw-bold reveal">Résumés of Our Team</h1>
+      <p class="text-secondary reveal">Please choose one to view the resume</p>
+    </header>
+
+	<div class="buttons">
+		<a href="resume2.html" class="btn reveal">sudaniel</a>
+		<a href="xhuang.html" class="btn reveal">xhuang</a>
+	</div>
+	<script>
+		window.addEventListener('DOMContentLoaded', () => {
+		  const lines = document.querySelectorAll('.reveal');
+		  lines.forEach((el, i) => {
+			setTimeout(() => el.classList.add('show'), i * 300); // 0ms, 200ms, 400ms...
+		  });
+		});
+	  </script>
+
+</body>
+</html>

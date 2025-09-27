@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background</title>
+    <link rel="stylesheet" href="backgroound.css">
+</head>
+<body>
+    <button id="colorBtn">Click Me To Change Color</button>
+
+    <script>
+        // List of colors
+        const colors = ["#FAEBD7", "#00FFFF", "#8A2BE2", "#5F9EA0", "#D2691E", "#006400", "#8B0000"];
+    
+        const button = document.getElementById("colorBtn");
+        button.addEventListener("click", () => {
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.backgroundColor = randomColor;
+        });
+      </script>
+</body>
+</html>

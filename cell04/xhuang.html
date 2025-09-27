@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>xhuang Resume</title>
+ <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- bootstrap icons for nar bar -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { padding-top: 70px; }
+    
+    /* --- Icon-only navbar that expands on hover --- */
+    .navbar .nav-link{
+      display:flex; align-items:center; gap:.5rem;
+      white-space:nowrap;
+      padding:.5rem .6rem;               /* compact by default */
+      transition: padding .2s ease;
+    }
+    .navbar .nav-link .bi{
+      font-size:1.15rem;                 /* icon size */
+      transition: transform .2s ease, color .2s ease;
+    }
+    /* Hide labels initially */
+    .navbar .nav-link .label{
+      max-width:0; opacity:0; overflow:hidden;
+      transition:max-width .25s ease, opacity .25s ease;
+    }
+    /* On hover/focus: reveal label and pad link a bit */
+    .navbar .nav-item:hover .nav-link,
+    .navbar .nav-link:focus{
+      padding:.5rem .9rem;
+    }
+    .navbar .nav-item:hover .label,
+    .navbar .nav-link:focus .label{
+      max-width:220px; opacity:1;
+    }
+    .navbar .nav-item:hover .bi,
+    .navbar .nav-link:focus .bi{
+      transform:scale(1.15);
+    }
+    /* Mobile: always show labels when collapsed menu is used */
+    @media (max-width: 991.98px){
+      .navbar .nav-link .label{ max-width:220px; opacity:1; }
+    }
+
+    .avatar {
+      width: 150px; height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    section { padding: 60px 0; }
+	  #about { background: #f9fafb; }
+    #experience { background: #fff; }
+    #projects { background: #f9fafb; }
+    #education { background: #fff; }
+	  #languages { background: #f9fafb; }
+    #contact { background: #f1f5f9; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">xhuang</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html" aria-label="HomePage">
+              <i class="bi bi-house"></i><span class="label"> HomePage</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about" aria-label="About">
+              <i class="bi bi-person"></i><span class="label"> About</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#experience" aria-label="Experience">
+              <i class="bi bi-briefcase"></i><span class="label"> Experience</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects" aria-label="Projects">
+              <i class="bi bi-code-slash"></i><span class="label"> Projects</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#education" aria-label="Education">
+              <i class="bi bi-mortarboard"></i><span class="label"> Education</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#languages" aria-label="Languages">
+              <i class="bi bi-translate"></i><span class="label"> Languages</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact" aria-label="Contact">
+              <i class="bi bi-envelope"></i><span class="label"> Contact</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Part 1: About -->
+  <section id="about" class="text-center">
+    <div class="container">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.1oiqgHYuReRcs4y0NBQqQgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Profile photo" class="avatar mb-3">
+      <h1 class="fw-bold">xhuang</h1>
+      <p class="lead text-muted">42 Student</p>
+      <p>Passionate about coding real-world problems through technology.</p>
+    </div>
+  </section>
+
+ <!-- Experience -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="mb-4 text-center">Experience</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h5>Student, 42 Heilbronn</h5>
+          <small class="text-muted">2024 – Present</small>
+          <ul>
+            <li>Completed projects in C (minishell, ray tracer, etc.).</li>
+            <li>Developed strong problem-solving and teamwork skills.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h5>Skills</h5>
+          <span class="badge bg-secondary">C</span>
+          <span class="badge bg-secondary">C++</span>
+          <span class="badge bg-secondary">Python</span>
+          <span class="badge bg-secondary">JavaScript</span>
+          <span class="badge bg-secondary">Linux</span>
+          <span class="badge bg-secondary">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="mb-4 text-center">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h5>miniRT (Ray Tracer)</h5>
+          <p>Implemented a ray tracer in C with support for multiple objects, lighting, and reflections.</p>
+        </div>
+        <div class="col-md-6">
+          <h5>microshell</h5>
+          <p>Developed a shell in C with support for pipes and basic commands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Education -->
+  <section id="education">
+    <div class="container">
+      <h2 class="mb-4 text-center">Education</h2>
+      <ul class="list-unstyled text-center">
+        <li><strong>42 Heilbronn</strong> — Software Engineering Program (2024–Present)</li>
+        <li><strong>University of Augsburg</strong> — Information Systems (2024–Present)</li>
+        <li><strong>TUM (past)</strong> — Information Engineering</li>
+      </ul>
+    </div>
+  </section>
+
+   <!-- Languages -->
+  <section id="languages">
+    <div class="container text-center">
+      <h2 class="mb-4">Languages</h2>
+      <p>
+        🇨🇳 <span class="badge bg-primary">Chinese — Native</span><br>
+        🇬🇧 <span class="badge bg-success">English — Fluent</span><br>
+        🇩🇪 <span class="badge bg-warning text-dark">German — Intermediate (B1)</span>
+      </p>
+    </div>
+  </section>
+
+
+  <!-- Part 3: Contact -->
+  <section id="contact">
+    <div class="container text-center">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:huangxj1993@gmail.com">xhuang@gmail.com</a></p>
+      <p>
+        <a href="https://www.google.com.hk/webhp?hl=zh-CN&sourceid=cnhp&gws_rd=ssl"><i class="bi bi-linkedin"></i> LinkedIn</a> | 
+        <a href="#"><i class="bi bi-github"></i> GitHub</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="text-center py-3 bg-dark text-light">
+    © xhuang 2025
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

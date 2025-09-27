@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ToDo</title>
+       <style>
+        body{
+            margin: 0;
+            height: 100vh;                  /* full viewport height */
+            display: flex;                  /* enable flexbox */
+            justify-content: center;        /* center horizontally */
+            align-items: center;            /* center vertically */
+            background-color: lightgray;      /* just for contrast */
+        }
+        table {
+            border: black 2px solid;
+            border-collapse: collapse;
+            background-color: #FAEBD7;
+            padding: 20px;
+            text-align: center;
+            width: 480px;
+            height: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        #action {
+            margin-bottom: 12px;
+        }
+        #addBtn { 
+            padding: 6px 12px; 
+            font-size: 14px; 
+            cursor: pointer; 
+        }
+
+        #ft_list { 
+            border: 1px solid #ddd; 
+            min-height: 60px; 
+            padding: 10px; 
+        }
+        
+        #ft_list .todo {
+            background:lightgoldenrodyellow; 
+            border: 1px solid #ccc;
+            margin: 6px 0; 
+            padding: 8px 10px; 
+            border-radius:6px; 
+            cursor:pointer;
+        }
+
+        #ft_list .todo:hover { background:#eee; }
+
+       </style>
+    </head>
+    <body>
+        <table>
+            <tr>
+                <td>
+                    <h1>My ToDo List</h1>
+                </td>
+            </tr>
+            <tr>
+                <td>
+
+                    <div id="action">
+                        <button id="addBtn">New</button>
+                    </div>
+            
+                    <div id="ft_list"></div>
+                </td>
+            </tr>
+        </table>
+       
+        <script src="todo.js"></script>
+    </body>
+</html>

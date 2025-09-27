@@ -1,0 +1,72 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}    
+
+body, #contact, #about {
+    color: lightblue;
+    background-color: black !important;
+    font-family:    monospace, Arial, sanserif;
+    scroll-padding-top: 70px; /* avoids content hiding under navbar when scrolling */
+}
+
+main {
+    flex: 1;
+}
+
+section .container p,
+section .container li,
+section .container span {
+    margin-left: 30px;
+    color:      white;
+}
+
+#contact .container a:hover {
+    text-decoration: underline;
+}
+
+#about {
+    padding: 70px 0 20px 0;
+}
+
+#experience, #contact {
+    padding: 10px 0;
+}
+
+#experience p, #experience li, #experience span { color: white;}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar .nav-link {
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.navbar .nav-link i:hover {
+    color: coral;
+}
+
+.footer-line {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin-bottom: 5px;
+}
+
+footer { 
+    margin-top: auto;
+    color: dark;
+    padding: 10px 0;
+}
+
+.copyright {
+    text-align: right;
+    font-style: italic;
+    padding-right: 10px;
+}
+

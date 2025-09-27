@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Balloon</title>
+       <style>
+        body{
+            margin: 0;
+            height: 100vh;       
+            display: flex;  
+            justify-content: center;  
+            align-items: center;  
+            background-color: #f0f0f0;  
+        }
+        .balloon {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            border-radius: 50%;
+            position: relative;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+       </style>
+       <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    </head>
+    <body>
+        <div class="balloon" id="balloon"></div>
+
+        <script>
+
+            $(document).ready(function () {
+                const startSize = 200;
+                let size = startSize;
+                const maxSize = 420;
+                const colors = ["red", "green", "blue"];
+                let colorIndex = 0;
+
+                // Click to grow
+                $("#balloon").click(function () {
+                    size += 10;
+                    if (size > maxSize) {
+                    size = startSize; // reset back to original size
+                    }
+                    $(this).css({
+                    width: size + "px",
+                    height: size + "px",
+                    backgroundColor: colors[colorIndex = (colorIndex + 1) % colors.length]
+                    });
+                });
+
+                // Mouse leave
+                $("#balloon").mouseleave(function () {
+                    size = Math.max(size - 5, startSize);
+                    $(this).css({
+                    width: size + "px",
+                    height: size + "px",
+                    backgroundColor: colors[colorIndex = (colorIndex - 1 + colors.length) % colors.length]
+                    });
+                });
+            });
+        </script>
+    </body>
+</html>

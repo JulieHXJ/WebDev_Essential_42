@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini Calculator</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 20px; 
+            text-align: center;
+            background-color: #FAEBD7;
+        }
+        form { 
+            display: inline-flex; 
+            gap: 8px; 
+            align-items: center; 
+            flex-wrap: wrap; 
+
+        }
+        input, select { 
+            padding: 6px 8px; 
+            font-size: 16px; 
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h1>Mini Calculator</h1>
+
+    <form id="calcForm">
+        <input type="text" id="left" value="0" />
+        <select id="op">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+            <option value="%">%</option>
+        </select>
+        <input type="text" id="right" value="0" />
+        <input type="submit" value="Try me!">
+    </form>
+
+
+    <script>
+        $(function () {
+            function isNonNegInt(s) {
+                return /^\d+$/.test(s);
+            }
+
+            function calculate(a, o, b) {
+                switch (o) {
+                    case '+': return a + b;
+                    case '-': return a - b;
+                    case '*': return a * b;
+                    case '/': return a / b;
+                    case '%': return a % b;
+                    default: return NaN;
+                }
+            }
+
+            $('#calcForm').on('submit', function (e) {
+                e.preventDefault();
+
+                const leftVal = $('#left').val().trim();
+                const rightVal = $('#right').val().trim();
+                const opVal = $('#op').val();
+
+                if (!isNonNegInt(leftVal) || !isNonNegInt(rightVal)) {
+                    alert("Error : (");
+                    return;
+                }
+
+                const a = parseInt(leftVal, 10);
+                const b = parseInt(rightVal, 10);
+
+                if ((opVal == '/' || opVal == '%') && b == 0) {
+                    console.log("It’s over 9000!");
+                    alert("It’s over 9000!");
+                    return;
+                }
+
+                const result = calculate(a, opVal, b);
+                console.log(result);
+                alert(result);
+            });
+
+            setInterval( function () {
+                alert('Please, use me...');
+            }, 30000);
+        });
+    </script>  
+</body>
+</html>
